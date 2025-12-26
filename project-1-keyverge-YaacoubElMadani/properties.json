@@ -1,0 +1,29 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "photos": [{"url": "https://mohammad-elfar-testing.s3.eu-central-1.amazonaws.com/properties/barcelona_primary.jpg", "role": "primary"}],
+      "space": "190m²", "bedrooms": 3, "bathrooms": 2, "parking_count": 1, "country": "Spain", "city": "Barcelona", "price": 890000, "is_for_sale": true
+    },
+    {
+      "id": 12,
+      "photos": [{"url": "https://mohammad-elfar-testing.s3.eu-central-1.amazonaws.com/properties/losangeles_primary.jpg", "role": "primary"}],
+      "space": "300m²", "bedrooms": 5, "bathrooms": 4, "parking_count": 3, "country": "USA", "city": "Los Angeles", "price": 4600000, "is_for_sale": true
+    },
+    {
+      "id": 10,
+      "photos": [{"url": "https://mohammad-elfar-testing.s3.eu-central-1.amazonaws.com/properties/london_primary.jpg", "role": "primary"}],
+      "space": "210m²", "bedrooms": 4, "bathrooms": 3, "parking_count": 2, "country": "UK", "city": "London", "price": 2500000, "is_for_sale": true
+    },
+    {
+      "id": 6,
+      "photos": [{"url": "https://mohammad-elfar-testing.s3.eu-central-1.amazonaws.com/properties/dubai_primary.jpg", "role": "primary"}],
+      "space": "250m²", "bedrooms": 5, "bathrooms": 4, "parking_count": 2, "country": "UAE", "city": "Dubai", "price": 5200000, "is_for_sale": true
+    },
+    {
+      "id": 2,
+      "photos": [{"url": "https://mohammad-elfar-testing.s3.eu-central-1.amazonaws.com/properties/paris_primary.jpg", "role": "primary"}],
+      "space": "220m²", "bedrooms": 4, "bathrooms": 3, "parking_count": 2, "country": "France", "city": "Paris", "price": 3200, "is_for_rent": true
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    margin: 0;
+    font-family: 'Michroma', sans-serif;
+    background-color: #ffffff;
+    color: white;
+}
+
+.hero-section {
+    height: 100vh;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+        url('properties/1.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(18, 18, 18, 0.85);
+    backdrop-filter: blur(8px);
+    border-radius: 50px;
+    padding: 10px 30px;
+    width: clamp(300px, 90%, 1200px);
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+}
+.nav-links-left,
+.nav-links-right {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.nav-links-right {
+    justify-content: flex-end;
+}
+
+.nav-logo img {
+    height: 30px;
+    vertical-align: middle;
+}
+.content-wrapper {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    right: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    z-index: 5;
+}
+.property-details h1 {
+    font-size: 3rem;
+    font-weight: 500;
+    margin: 0;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.property-details p {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin: 5px 0 0 0;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+}
+.property-specs {
+    color: black;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 15px;  
+    border-radius: 12px;
+}
+
+.spec-item {
+    width: 85px;
+    height: 85px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 400;
+    background-color: #ffffff;
+}
+
+.spec-item i {
+    font-size: 1.8rem;
+}
+
+.spec-item sup {
+    font-size: 0.7em;
+}
+.spec-item img {
+    width: 20px;  
+    height: 20px;
+}

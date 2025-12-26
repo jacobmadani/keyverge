@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyVerge Estates</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero-section">
+        <div class="video-background">
+            <video autoplay muted loop id="myVideo">
+                <source src="hero.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div><header>
+    <div class="header-controls-wrapper">
+        <div id="accessibilityControls" class="toolbar-container hidden">
+            <button class="toolbar-btn">
+                <svg class="icon-text" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                Read Aloud
+            </button>
+            <button class="toolbar-btn">Increase Size</button>
+            <button class="toolbar-btn">Decrease Size</button>
+        </div>
+        <div class="controls">
+            <button id="settingsBtn" aria-label="Settings">
+                <img src="settings.svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-settings" style="filter: brightness(0) invert(1);"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 5 19.4a1.65 1.65 0 0 0-1.82-.33l-.06-.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 5 5a1.65 1.65 0 0 0 .33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 3.66V3a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06-.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            </button>
+            <button id="playPauseBtn" aria-label="Play/Pause">
+                </button>
+        </div>
+    </div>
+</header>
+        <main>
+            <div class="message-slots">
+                <p id="slotElement1" class="msg-slot"></p>
+                <h1 id="slotElement2" class="msg-slot"></h1>
+                <p id="slotElement3" class="msg-slot"></p>
+            </div>
+        </main>
+        <div class="footer">
+            <nav>
+                <a href="about.html">About</a>
+                <a href="listings.html">Listings</a>
+            </nav>
+            <div class="logo">
+                <img src="logo.svg" alt="KeyVerge Estates Logo" class="logo-icon">
+            </div>
+            <a href="#" class="contact-link">Contact</a>
+        </div>
+    </div> 
+    <section class="discover-cities-section py-5">
+        <div class="container-fluid p-0">
+            <div class="d-flex justify-content-between align-items-center mb-4 px-3 px-md-5">
+                <h2 class="text-dark mb-0">Discover Top Cities</h2>
+                <a href="listings.html" class="properties-link">View All Listings &rarr;</a>
+            </div>
+            <div class="row g-0">
+                <div class="col-12 col-md-4">
+                    <div class="city-card">
+                        <img src="paris.jpg" class="img-fluid" alt="Paris">
+                        <div class="city-overlay">
+                            <h3 class="city-name">Paris</h3>
+                        </div>
+                        <a href="#" class="city-arrow-circle d-flex align-items-center justify-content-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="city-card">
+                        <img src="miami.jpg" class="img-fluid" alt="Miami">
+                        <div class="city-overlay">
+                            <h3 class="city-name">Miami</h3>
+                        </div>
+                        <a href="#" class="city-arrow-circle d-flex align-items-center justify-content-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="city-card">
+                        <img src="rome.jpg" class="img-fluid" alt="Rome">
+                        <div class="city-overlay">
+                            <h3 class="city-name">Rome</h3>
+                        </div>
+                        <a href="#" class="city-arrow-circle d-flex align-items-center justify-content-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-5">
+                    <div class="about-title-container">
+                        <h2 class="about-title">
+                            <span>About</span>
+                            <span>KeyVerge</span>
+                            <span>Estates
+                                <svg class="logo-octagon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <polygon points="29.289,0 70.711,0 100,29.289 100,70.711 70.711,100 29.289,100 0,70.711 0,29.289" />
+                                </svg>
+                            </span>
+                        </h2>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-7">
+                    <div class="row">
+                        <div class="col-12 col-md-6">
+                            <div class="feature-card">
+                                <div class="icon-wrapper">
+                                    <img src="card-crown.png" width="24" height="24" alt="Crown icon">
+                                </div>
+                                <h4>Prime Locations</h4>
+                                <p>We offer properties in the most sought-after neighborhoods, ensuring your home or investment is surrounded by the best amenities.</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 mt-4">
+                            <div class="feature-card">
+                                <div class="icon-wrapper">
+                                    <img src="card-user.png" width="24" height="24" alt="User icon">
+                                </div>
+                                <h4>Client Satisfaction</h4>
+                                <p>Our personalized approach puts your needs first — that's why our clients trust us and often come back for their next move.</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="feature-card">
+                                <div class="icon-wrapper">
+                                    <img src="card-bulb.png" width="24" height="24" alt="Bulb icon">
+                                </div>
+                                <h4>Expert Guidance</h4>
+                                <p>From the first viewing to final paperwork, our team is with you every step of the way, making the process smooth and stress-free.</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="feature-card">
+                                <div class="icon-wrapper">
+                                    <img src="card-globe.png" width="24" height="24" alt="Globe icon">
+                                </div>
+                                <h4>Diverse Property Portfolio</h4>
+                                <p>Find your perfect match from our curated selection of modern apartments, family homes, and investment opportunities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="stats-section py-0">
+    <div class="container ">
+        <div class="row align-items-center">
+         
+            <div class="col-lg-6 text-start">
+               
+                <img src="building-outline.png" class="img-fluid" alt="Architectural building outline">
+            </div>
+            <div class="col-lg-6">
+                <div class="stats-content">
+                    <div class="stat-item">
+                        <span class="stat-label">500+</span>
+                        <span class="stat-label">happy clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">200+</span>
+                        <span class="stat-label">properties sold</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">10+</span>
+                        <span class="stat-label">years of experience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials-section">
+    <div class="testimonials-container">
+        <div class="testimonial-header">
+            <div class="quote-icon-bg">”</div>
+            <p class="section-subtitle">TESTIMONIALS</p>
+            <h2 class="section-title">Don't take our word for it!<br>Hear it from our clients<span class="dot"></span></h2>
+        </div>
+        
+        <div class="swiper testimonials-swiper">
+            <div class="swiper-wrapper">
+                
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">I've worked with several agencies over the years, but none matched the professionalism and dedication I experienced here. KeyVerge Estates turned what could have been a complicated sale into a fast, easy process.</p>
+                        <div class="author-info">
+                            <img src="testimonial.png" alt="Profile of Daniel Brooks">
+                            <div class="author-details">
+                                <span class="author-name">Daniel Brooks</span>
+                                <span class="author-title">Restaurant Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-card video-testimonial">
+                        <img src="testimonial-2.png" alt="Sophia Turner" class="video-poster">
+                        <video loop playsinline>
+                            <source src="testimonial-video.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="play-button"></div>
+                        <div class="pause-button"></div>
+                        <div class="author-info">
+                            <img src="testimonial-2.png" alt="Profile of Sophia Turner">
+                            <div class="author-details">
+                                <span class="author-name">Sophia Turner</span>
+                                <span class="author-title">TAX Specialist</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The team at KeyVerge Estates made my first home purchase so smooth and stress-free. They truly listened to what I wanted and found the perfect apartment in no time.</p>
+                        <div class="author-info">
+                            <img src="testimonial-3.png" alt="Profile of Emily Carter">
+                            <div class="author-details">
+                                <span class="author-name">Emily Carter</span>
+                                <span class="author-title">Marketing Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The agents were incredibly patient and understood the market. With their help, I found the perfect home for my family's needs. Highly recommended!</p>
+                        <div class="author-info">
+                            <img src="testimonial-4.png" alt="Profile of Michael Reed">
+                            <div class="author-details">
+                                <span class="author-name">Michael Reed</span>
+                                <span class="author-title">Infrastructure Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">A five-star experience from start to finish. The attention to detail and market knowledge from the KeyVerge team was second to none.</p>
+                        <div class="author-info">
+                            <img src="testimonial-5.png" alt="Profile of Jessica Wang">
+                            <div class="author-details">
+                                <span class="author-name">James Bennett</span>
+                                <span class="author-title">CEO of HighTech</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="prop-container">
+<section class="top-properties">
+  <div class="properties-header">
+    <h2 class="properties-title">
+      <span class="title-dot"></span>Top Properties
+    </h2>
+    <a href="listings.html" class="properties-link">View All Listings →</a>
+  </div>
+  <div class="property-stack__slider swiper">
+    <div class="swiper-wrapper">
+    </div>
+  </div>
+</section>
+</div>
+<footer class="contact-footer">
+  <div class="container">
+    <div class="footer-main">
+      <h2 class="footer-title">Get In Touch</h2>
+      <div class="footer-content">
+        <div class="footer-image">
+          <img src="building-footer.jpg" alt="Modern house">
+        </div>
+        <div class="footer-contact-info">
+          <div class="contact-item">
+            <p>Phone Number</p>
+            <h4>+961 1 000 000</h4>
+          </div>
+          <div class="contact-item">
+            <p>HQ Address</p>
+            <h4>Beirut, Downtown</h4>
+          </div>
+          <div class="contact-item full-width">
+            <p>Email Address</p>
+            <h4>info@keyverge.com</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+<div class="bgrnd">
+    <div class="footer-secondary">
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Listings</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <p>© 2025 KeyVerge. All Right Reserved</p>
+    </div>
+</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const video = document.getElementById('myVideo');
+    const playPauseBtn = document.getElementById('playPauseBtn');
+    const settingsBtn = document.getElementById('settingsBtn');
+    const accessibilityControls = document.getElementById('accessibilityControls');
+    if (settingsBtn && accessibilityControls) {
+        settingsBtn.addEventListener('click', function() {
+            accessibilityControls.classList.toggle('hidden');
+        });
+    }
+    if (video && playPauseBtn) {
+        function togglePlayPause() {
+            if (video.paused || video.ended) {
+                video.play();
+                playPauseBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-pause"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+            } else {
+                video.pause();
+                playPauseBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-play"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
+            }
+        }
+        if (!video.paused) {
+            playPauseBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-pause"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+        } else {
+            playPauseBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-play"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
+        }
+
+        playPauseBtn.addEventListener('click', togglePlayPause);
+    }
+    const messages = [ "Find Your Perfect Home Today", "Homes for Exceptional Lives", "Live Where Life Happens" ];
+    const slotElements = [
+        document.getElementById('slotElement1'),
+        document.getElementById('slotElement2'),
+        document.getElementById('slotElement3')
+    ];
+    if (slotElements[0] && slotElements[1] && slotElements[2]) {
+        let currentVisualRoleMapping = [
+            { element: slotElements[0], class: 'top-slot', messageIndexOffset: -1 },
+            { element: slotElements[1], class: 'main-slot', messageIndexOffset: 0 },
+            { element: slotElements[2], class: 'bottom-slot', messageIndexOffset: 1 }
+        ];
+        let activeMainMessageIndex = 0;
+        function updateMessageDisplay() {
+            slotElements.forEach(el => {
+                const roleConfig = currentVisualRoleMapping.find(config => config.element === el);
+                if (roleConfig) {
+                    const messageIndex = (activeMainMessageIndex + roleConfig.messageIndexOffset + messages.length) % messages.length;
+                    el.textContent = messages[messageIndex];
+                    el.classList.remove('top-slot', 'main-slot', 'bottom-slot');
+                    el.classList.add(roleConfig.class);
+                }
+            });
+        }
+        updateMessageDisplay();
+        setInterval(() => {
+            activeMainMessageIndex = (activeMainMessageIndex + 1) % messages.length;
+            const oldTopElement = currentVisualRoleMapping.find(config => config.class === 'top-slot').element;
+            const oldMainElement = currentVisualRoleMapping.find(config => config.class === 'main-slot').element;
+            const oldBottomElement = currentVisualRoleMapping.find(config => config.class === 'bottom-slot').element;
+            currentVisualRoleMapping = [
+                { element: oldMainElement, class: 'top-slot', messageIndexOffset: -1 },
+                { element: oldBottomElement, class: 'main-slot', messageIndexOffset: 0 },
+                { element: oldTopElement, class: 'bottom-slot', messageIndexOffset: 1 }
+            ];
+            updateMessageDisplay();
+        }, 4000);
+    }
+    const heroSection = document.querySelector('.hero-section');
+    const footerToStick = heroSection ? heroSection.querySelector('.footer') : null;
+    if (heroSection && footerToStick) {
+        const heroHeight = heroSection.offsetHeight;
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > heroHeight) {
+                footerToStick.classList.add('sticky-header');
+            } else {
+                footerToStick.classList.remove('sticky-header');
+            }
+        });
+    }
+    const videoModal = document.getElementById('videoModal');
+    if (videoModal) {
+        const videoPlayer = videoModal.querySelector('#testimonialVideoPlayer'); 
+        if (videoPlayer) {
+            videoModal.addEventListener('show.bs.modal', () => videoPlayer.play());
+            videoModal.addEventListener('hide.bs.modal', () => videoPlayer.pause());
+        }
+    }
+    var swiper = new Swiper(".property-stack__slider", {
+        effect: "cards",
+        grabCursor: true,
+        loop: true,
+        cardsEffect: {
+            perSlideOffset: 8,
+            perSlideRotate: 2,
+        },
+    });
+    
+// fetch property data from JSON file
+    async function fetchProperties() {
+        try {
+            const response = await fetch('https://mohammad-elfar-testing.s3.eu-central-1.amazonaws.com/properties.json');
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            const data = await response.json();
+            return data.properties;
+        } catch (error) {
+            console.error("Could not fetch properties:", error);
+            return [];
+        }
+    }
+
+    // create and display property cards
+    function displayProperties(properties) {
+        const swiperWrapper = document.querySelector('.property-stack__slider .swiper-wrapper');
+        if (!swiperWrapper) return;
+
+        swiperWrapper.innerHTML = ''; 
+        properties.forEach(property => {
+            const formattedPrice = property.price.toLocaleString('en-US');
+            
+            const cardHTML = `
+                <div class="property-stack__card swiper-slide" style="background-image: url('${property.photos[0].url}');">
+                    <div class="card-specs">
+                        <span><i class="fa-solid fa-ruler-combined"></i> ${property.space}</span>
+                        <span><i class="fa-solid fa-bed"></i> ${property.bedrooms}</span>
+                        <span><i class="fa-solid fa-car"></i> ${property.parking_count}</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">
+                            <img src="https://flagcdn.com/w40/${property.country.toLowerCase().substring(0, 2)}.png" alt="${property.country} Flag">
+                            <div>
+                                <h4>${property.city}, ${property.country}</h4>
+                                <a href="#" class="location-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-price">$${formattedPrice}</div>
+                    </div>
+                </div>
+            `;
+            swiperWrapper.innerHTML += cardHTML;
+        });
+    }
+    async function initializeSlider() {
+        const properties = await fetchProperties();
+        displayProperties(properties);
+
+        new Swiper(".property-stack__slider", {
+            effect: "cards",
+            grabCursor: true,
+            loop: true,
+            cardsEffect: {
+                perSlideOffset: 8,
+                perSlideRotate: 2,
+            },
+        });
+    }
+    initializeSlider();
+    const Modal = document.getElementById('videoModal');
+    if (videoModal) {
+    }
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    // 1. Initialize Swiper with responsive breakpoints
+    const swiper = new Swiper('.testimonials-swiper', {
+        loop: true,
+        grabCursor: true,
+        // Responsive settings
+        breakpoints: {
+            // when window width is >= 320px
+            320: {
+                slidesPerView: 1,
+                spaceBetween: 20
+            },
+            768: {
+                slidesPerView: 2,
+                spaceBetween: 20
+            },
+           
+            1024: {
+                slidesPerView: 3,
+                spaceBetween: 20
+            },
+          
+            1440: {
+                slidesPerView: 4,
+                spaceBetween: 20
+            }
+        }
+    });
+
+    const videoCard = document.querySelector('.video-testimonial');
+    if (videoCard) {
+        const playButton = videoCard.querySelector('.play-button');
+        const pauseButton = videoCard.querySelector('.pause-button');
+        const video = videoCard.querySelector('video');
+
+        playButton.addEventListener('click', (e) => {
+            e.stopPropagation();
+            videoCard.classList.add('is-playing');
+            video.play();
+        });
+        
+        pauseButton.addEventListener('click', (e) => {
+            e.stopPropagation();
+            videoCard.classList.remove('is-playing');
+            video.pause();
+        });
+
+        video.addEventListener('ended', () => {
+             videoCard.classList.remove('is-playing');
+             video.currentTime = 0;
+        });
+    }
+});
+</script>
